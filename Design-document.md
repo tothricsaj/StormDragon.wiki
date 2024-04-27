@@ -15,8 +15,8 @@ The Community Event Calendar App is designed to allow a small community to manag
 ## Requirements
 
 **Must have:**
-- A calendar page to view all upcoming events.
-- Filter options on the calendar page to view either all events or only those the user has applied to.
+- An Event Listing Page (ELP) to view all upcoming events.
+- Filter options on the ELP to view either all events or only those the user has applied to.
 - An event page for each event, displaying the title, description, and date.
 - Functionality for users to apply to events.
 - Admin page for creating and modifying events.
