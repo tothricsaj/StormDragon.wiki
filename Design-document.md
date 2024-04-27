@@ -52,6 +52,7 @@ The application will be developed using Node.js for the backend and React for th
   - `userId` (ObjectID)
   - `email` (String)
   - `password` (String)
+  - `role` (String)
 - **Events Collection**
   - `eventId` (ObjectID)
   - `title` (String)
