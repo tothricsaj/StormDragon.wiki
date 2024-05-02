@@ -18,3 +18,18 @@
 * **Data Flow:** When a user submits the BookingForm, the application processes the application to the event, potentially communicating with a backend service to register the user's participation.
 
 ![SD_event_flow](https://github.com/tothricsaj/StormDragon/assets/16375198/4ab109b1-1e26-46e0-94f1-d0ee3e2da592)
+
+### Method (Continued)
+
+#### Admin Page
+The Admin Page serves as the control panel for managing events. It includes several key components designed to facilitate the creation, modification, and oversight of event details:
+
+- **AdminForm Component**: Allows for the input and modification of event details. Fields include event name, description, date, location, and other relevant information.
+- **AdminControls Component**: Provides buttons or other controls for submitting new events, updating existing events, and possibly deleting events. This component handles the interaction with backend services to store and manage the event data.
+
+#### Interaction and Data Flow
+- **Data Input**: Administrators enter or modify event information through the `AdminForm`.
+- **Data Submission**: Upon submitting the form via `AdminControls`, the data is sent to the backend. Depending on the operation (create, update, delete), the backend processes these changes, which then reflect across the user-facing parts of the application.
+
+
+![SD_admin-dataflow](https://github.com/tothricsaj/StormDragon/assets/16375198/46c4f697-8a4f-4b25-9269-ea1068032bf5)
