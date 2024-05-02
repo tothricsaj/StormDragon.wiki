@@ -6,3 +6,15 @@
 * **Presentational Components:** These are components focused purely on UI, receiving data as props. For example, in the Events Listing Page, you might have an EventCard component that displays the event details.
 
 ![SD_fe_struct](https://github.com/tothricsaj/StormDragon/assets/16375198/ad2e2f29-f223-460d-b0cc-c448705a4382)
+
+
+## Event Listing Page
+* **EventCard Component:** Displays a summary of each event. This component includes essential information such as the event's title, a brief description, and the event date. Each EventCard is clickable.
+* **Interaction:** When a user clicks on an EventCard, the application routes the user to the corresponding Event Details Page for that specific event.
+
+## Event Details Page
+* **EventDetailsView Component:** Shows detailed information about the event. It includes a full description, date, location, and other relevant details.
+* **BookingForm Component:** Allows users to apply to the event. This form might include fields for user information, the number of participants, and a submit button.
+* **Data Flow:** When a user submits the BookingForm, the application processes the application to the event, potentially communicating with a backend service to register the user's participation.
+
+![SD_event_flow](https://github.com/tothricsaj/StormDragon/assets/16375198/4ab109b1-1e26-46e0-94f1-d0ee3e2da592)
