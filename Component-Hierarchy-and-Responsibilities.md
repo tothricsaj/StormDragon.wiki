@@ -1,4 +1,4 @@
-Component Hierarchy and Responsibilities
+# Component Hierarchy and Responsibilities
 * **Shared Components:** Establish a library of reusable UI components like buttons, inputs, modals, etc. These will be used across different pages to ensure consistency and reduce code duplication.
 * **Layout Components:** Create components that define the page layout, such as headers, footers, and navigation bars. These can be used to wrap page-specific content.
 * **Page Components:** As you've defined - Admin Page, Events Listing Page, and Event Details Page. Each of these will contain the specific layout and functionality relevant to that part of the application.
